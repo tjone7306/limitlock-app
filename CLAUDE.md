@@ -1,5 +1,12 @@
 # limitlock-app
 
+> **What this repo holds:** the public LimitLock web pages (`index.html`,
+> `support.html`, `privacy-policy.html`), served by GitHub Pages from `main`.
+> The app's Swift source and Xcode project are **not** here; they live in a
+> separate private repo, and the Xcode notes below apply there. This repo is
+> public: keep private details out of it. Test the pages with
+> `python3 -B -m unittest discover -s tests`.
+
 Native iOS app — open the `.xcodeproj` or `.xcworkspace` file in Xcode.
 Companion to `limitlock.pro` (web app, separate repo).
 
